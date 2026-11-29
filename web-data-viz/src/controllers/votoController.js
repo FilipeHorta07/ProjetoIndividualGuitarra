@@ -1,9 +1,5 @@
 var votoModel = require("../models/votoModel");
 
-function testar(req, res) {
-    res.status(200).send("Controller de votos funcionando!");
-}
-
 function listar(req, res) {
 
     votoModel.listar()
