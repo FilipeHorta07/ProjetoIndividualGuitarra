@@ -55,7 +55,6 @@ function buscarEscolha(req, res) {
 
 
 module.exports = {
-    testar,
     listar,
     cadastrar,
     buscarEscolha
